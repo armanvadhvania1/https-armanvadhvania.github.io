@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cinema">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arman Sohil Vadhvania — Portfolio</title>
+  <meta name="description" content="Minimalist portfolio of Arman Sohil Vadhvania, studying at Newton School of Technology, Bengaluru. Exploring code, tech, cars, photography, cinematography, and gaming." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Minimalist Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Theme-Specific Live Hobby Particle Canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Ambient Grain / Grid Overlay -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" data-cursor="link">
+        <span class="brand-mark">ASV</span>
+        <span class="brand-dot"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-cursor="link">About</a>
+        <a href="#craft" data-cursor="link">Interests</a>
+        <a href="#lab" data-cursor="link">Lab</a>
+        <a href="#contact" data-cursor="link">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="live-clock" title="Bengaluru Local Time">
+          <span class="clock-dot"></span>
+          <span id="blr-time">BLR --:--</span>
+        </div>
+
+        <div class="theme-switcher" role="group" aria-label="Theme switcher">
+          <button class="theme-btn" data-theme-target="studio" title="Studio Light (1)" data-cursor="button">Studio</button>
+          <button class="theme-btn active" data-theme-target="cinema" title="Cinema Dark (2)" data-cursor="button">Cinema</button>
+          <button class="theme-btn" data-theme-target="apex" title="Apex Telemetry (3)" data-cursor="button">Apex</button>
+          <button class="theme-btn" data-theme-target="terminal" title="Terminal Phosphor (4)" data-cursor="button">Terminal</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="viewfinder-frame">
+        <span class="vf-corner vf-tl" aria-hidden="true"></span>
+        <span class="vf-corner vf-tr" aria-hidden="true"></span>
+        <span class="vf-corner vf-bl" aria-hidden="true"></span>
+        <span class="vf-corner vf-br" aria-hidden="true"></span>
+
+        <div class="hero-meta reveal-up">
+          <span class="mono-tag">00 / PORTFOLIO</span>
+          <span class="mono-tag">NEWTON SCHOOL OF TECHNOLOGY · BENGALURU</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line-reveal">Arman Sohil</span></span>
+          <span class="line-mask"><span class="line-reveal serif-italic">Vadhvania.</span></span>
+        </h1>
+
+        <p class="hero-subtitle reveal-up">
+          Student, builder, and visual storyteller. Exploring the intersection of
+          <span class="highlight-word">code</span>, <span class="highlight-word">machines</span>,
+          and <span class="highlight-word">cinema</span>.
+        </p>
+
+        <div class="hero-actions reveal-up">
+          <a href="#craft" class="btn-primary" data-cursor="button">
+            <span>Explore Interests</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#lab" class="btn-ghost" data-cursor="link">View The Lab</a>
+        </div>
+
+        <div class="hero-footer-bar reveal-up">
+          <span class="mono-muted">PRESS <kbd>T</kbd> TO CYCLE THEMES</span>
+          <span class="scroll-cue">SCROLL ↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Spec Sheet Section -->
+    <section id="about" class="section container">
+      <div class="section-header reveal-up">
+        <span class="mono-tag">01 / ABOUT</span>
+        <h2 class="section-title">Learning in public,<br />building from first principles.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal-up">
+          <p class="lead-text">
+            I’m <strong>Arman Sohil Vadhvania</strong>, currently studying at
+            <strong>Newton School of Technology, Bengaluru</strong>.
+          </p>
+          <p>
+            I’m drawn to things that blend precision with creativity—whether that’s writing clean logic,
+            dissecting how modern tech works, admiring automotive engineering, or framing a shot in
+            24fps and shaping its mood in the edit.
+          </p>
+          <p>
+            Right now, I’m focused on sharpening my engineering fundamentals and gearing up to ship my
+            first set of projects.
+          </p>
+
+          <div class="stack-strip" aria-label="Core languages">
+            <span class="mono-muted">STACK</span>
+            <span class="lang-pill"><span class="lang-dot"></span>Java</span>
+            <span class="lang-pill"><span class="lang-dot"></span>Python</span>
+            <span class="lang-pill"><span class="lang-dot"></span>HTML</span>
+          </div>
+        </div>
+
+        <aside class="spec-card reveal-up" data-tilt>
+          <div class="spec-header">
+            <span class="mono-tag">PROFILE // SPEC</span>
+            <span class="status-pill"><span class="pulse-dot"></span> ACTIVE</span>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Name</dt>
+              <dd>Arman Sohil Vadhvania</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Institute</dt>
+              <dd>Newton School of Technology</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Base</dt>
+              <dd>Bengaluru, India</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Projects</dt>
+              <dd>In the works (Coming Soon)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Stack</dt>
+              <dd>Java · Python · HTML</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Focus</dt>
+              <dd>Code · Tech · Visuals</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Hobbies / Interests Section -->
+    <section id="craft" class="section container">
+      <div class="section-header reveal-up">
+        <span class="mono-tag">02 / INTERESTS &amp; CRAFT</span>
+        <h2 class="section-title">What keeps me curious.</h2>
+      </div>
+
+      <div class="craft-grid">
+        <!-- 1. Coding -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">01</span>
+            <span class="craft-tag">LOGIC</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M8 9L4 12L8 15M16 9L20 12L16 15M13.5 7L10.5 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Coding</h3>
+          <p>Turning ideas into working software—building logic, scripts, and web foundations in Java, Python, and HTML.</p>
+          <div class="card-chips">
+            <span class="chip">Java</span>
+            <span class="chip">Python</span>
+            <span class="chip">HTML</span>
+          </div>
+          <div class="craft-meta">JAVA · PYTHON · HTML</div>
+        </article>
+
+        <!-- 2. Into Tech -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">02</span>
+            <span class="craft-tag">SYSTEMS</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M9 3V7M15 3V7M9 17V21M15 17V21M3 9H7M3 15H7M17 9H21M17 15H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Technology</h3>
+          <p>Following hardware, AI, developer tools, and the gear that pushes computing forward.</p>
+          <div class="craft-meta">SILICON · AI · TOOLS</div>
+        </article>
+
+        <!-- 3. Cars -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">03</span>
+            <span class="craft-tag">MACHINES</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M12 12L16.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>Cars</h3>
+          <p>Appreciating automotive design, mechanical engineering, aero, and driving dynamics.</p>
+          <div class="craft-meta">CHASSIS · AERO · RPM</div>
+        </article>
+
+        <!-- 4. Photography -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">04</span>
+            <span class="craft-tag">STILLS</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M4 8C4 6.89543 4.89543 6 6 6H8.5L10 4H14L15.5 6H18C19.1046 6 20 6.89543 20 8V17C20 18.1046 19.1046 19 18 19H6C4.89543 19 4 18.1046 4 17V8Z" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="12.5" r="3" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Photography</h3>
+          <p>Capturing light, framing everyday geometry, and telling stories in a single still frame.</p>
+          <div class="craft-meta">35MM · F/1.8 · RAW</div>
+        </article>
+
+        <!-- 5. Cinematography & Editing -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">05</span>
+            <span class="craft-tag">MOTION</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="6" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M17 10L21 7.5V16.5L17 14V10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Cinematography &amp; Editing</h3>
+          <p>Camera movement, pacing, sound design, and color grading to craft mood in motion.</p>
+          <div class="craft-meta">24FPS · TIMELINE · GRADE</div>
+        </article>
+
+        <!-- 6. Gaming -->
+        <article class="craft-card reveal-up" data-tilt>
+          <div class="craft-top">
+            <span class="craft-index">06</span>
+            <span class="craft-tag">INTERACTIVE</span>
+          </div>
+          <div class="craft-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M6 10C4.5 10 3.5 11.2 3.5 13C3.5 15.5 4.8 17.5 6.5 17.5C7.7 17.5 8.5 16.5 9.5 15.5H14.5C15.5 16.5 16.3 17.5 17.5 17.5C19.2 17.5 20.5 15.5 20.5 13C20.5 11.2 19.5 10 18 10H6Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 12.5V14.5M7 13.5H9M16 13H16.01M17.5 14H17.51" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Gaming</h3>
+          <p>Immersive worlds, competitive precision, and admiring real-time graphics &amp; game design.</p>
+          <div class="craft-meta">144HZ · INPUT · WORLDS</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects / Lab Section (Honest Placeholder for Upcoming Work) -->
+    <section id="lab" class="section container">
+      <div class="section-header reveal-up">
+        <span class="mono-tag">03 / THE LAB</span>
+        <h2 class="section-title">Projects in progress.</h2>
+        <p class="section-desc">
+          Nothing shipped publicly just yet—currently learning, prototyping, and preparing my first builds.
+        </p>
+      </div>
+
+      <div class="lab-list">
+        <div class="lab-item reveal-up">
+          <div class="lab-left">
+            <span class="lab-num">01</span>
+            <div>
+              <h3>First Web &amp; Software Build</h3>
+              <p>A clean, practical web application built from scratch as I level up at NST Bengaluru.</p>
+            </div>
+          </div>
+          <div class="lab-right">
+            <span class="lab-status"><span class="pulse-dot"></span> BUILDING</span>
+          </div>
+        </div>
+
+        <div class="lab-item reveal-up">
+          <div class="lab-left">
+            <span class="lab-num">02</span>
+            <div>
+              <h3>Creative Tech / Visual Experiment</h3>
+              <p>Merging interactive code with photography, motion, or automotive telemetry aesthetics.</p>
+            </div>
+          </div>
+          <div class="lab-right">
+            <span class="lab-status queued">QUEUED</span>
+          </div>
+        </div>
+
+        <div class="lab-item reveal-up">
+          <div class="lab-left">
+            <span class="lab-num">03</span>
+            <div>
+              <h3>Visual Reel &amp; Photo Archive</h3>
+              <p>A curated gallery of stills, edits, and short-form cinematography studies.</p>
+            </div>
+          </div>
+          <div class="lab-right">
+            <span class="lab-status queued">PLANNING</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container contact-section">
+      <div class="contact-box reveal-up">
+        <span class="mono-tag">04 / CONNECT</span>
+        <h2 class="contact-title">Let’s build or talk<br /><span class="serif-italic">tech, cars, or cinema.</span></h2>
+        <p class="contact-desc">
+          Open to connecting with fellow builders, students, creators, and anyone into cool ideas.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:armanvadhvania2008@gmail.com" class="btn-primary" data-cursor="button">Get in Touch</a>
+          <a href="https://github.com/armanvadhvania1" class="social-pill" data-cursor="link">GitHub ↗</a>
+          <a href="https://linkedin.com/in/arman-vadhvania-268054431" class="social-pill" data-cursor="link">LinkedIn ↗</a>
+          <a href="https://instagram.com/armanvadhvania1" class="social-pill" data-cursor="link">Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Arman Sohil Vadhvania</span>
+      <span class="mono-muted">BENGALURU · DESIGNED MINIMAL</span>
+    </div>
+  </footer>
+
+  <!-- Theme Toast Notification -->
+  <div class="theme-toast" id="theme-toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
